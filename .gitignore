@@ -1,3 +1,5 @@
 apicache
 throttle.ctrl
 data
+*.lwp
+user-config.py
